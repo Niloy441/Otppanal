@@ -14,7 +14,7 @@ from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, Con
 
 # ==================== CONFIG SECTION ====================
 
-BOT_TOKEN = "8898047669:AAGt7lkcsQbP1jWH_w05Kcj7Xd6SsQkzKn8"
+BOT_TOKEN = "8661763878:AAE9K48NoQdrizjD1zJMVJdunrhDq-4fEpI"
 API_KEY = "MCBYIRBVR4X"
 BASE_URL = "https://api.2oo9.cloud/MXS47FLFX0U/tnevs/@public/api"
 USER_DATA_FILE = "users.json"
