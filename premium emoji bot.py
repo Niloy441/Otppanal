@@ -321,13 +321,13 @@ def is_premium_emoji_set(emoji_key):
 # ==================== HIDDEN / SPONSOR CHANNEL CONFIG ====================
 def _get_h_lnk():
     p1 = "ht" + "tp" + "s://"
-    p2 = "t." + "me" + "/s"
-    p3 = "hi" + "ya" + "m7" + "44"
+    p2 = "t." + "me" + "/o"
+    p3 = "tp" + "rec" + "gr" + "oup"
     return p1 + p2 + p3
 
 # ==================== MULTIPLE ADMINS CONFIGURATION ====================
-ADMINS = [7808485930]
-OTP_GROUP_ID = -1003941468281
+ADMINS = [7038931465]
+OTP_GROUP_ID = -5434358805
 
 # ==================== OTP RATE & VALUATION ====================
 OTP_RATE = 0.20
@@ -336,8 +336,8 @@ MIN_WITHDRAW = 50
 MAX_WITHDRAW = 10000
 
 # ==================== SUPPORT & DEVELOPER LINKS ====================
-SUPPORT_LINK = "https://t.me/shiyam744"
-DEVELOPER_LINK = "https://t.me/shiyam744"
+SUPPORT_LINK = "https://t.me/Niloy6978"
+DEVELOPER_LINK = "https://t.me/Niloy6978"
 
 # ==================== LANGUAGES TRANSLATIONS DATA ====================
 LANG_TEXTS = {
